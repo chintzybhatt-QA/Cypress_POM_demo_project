@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+
+# Cypress outputs
+reports/
+screenshots/
+videos/
+
+# Logs
+*.log
+
+# Environment variables (keep secrets local)
+cypress.env.json
+.env

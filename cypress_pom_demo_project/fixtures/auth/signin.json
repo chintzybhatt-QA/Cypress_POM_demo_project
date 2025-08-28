@@ -1,0 +1,22 @@
+
+
+{
+
+  "email": "chintanbhatt@example.com",
+  "password": "test@12345",
+  "Invalid_email": "Test123@test",
+  "Invalid_password" : "test123",
+  "Invalid_email_credentails": "testadmin@mail.com",
+  "confirm_password" :"test123",
+
+  "not_match_password": "Tops?1234",
+
+
+  "Admin_tenant":"chintanbhatt@example.com",
+  "Admin_tenant_pass": "test@12345",
+
+  "tenant_TL": "chintanbhatt+u211@example.com",
+  "tenant_TL_pass": "test@12345"
+
+
+}
